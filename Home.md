@@ -204,6 +204,12 @@ git clone https://github.com/wbthomason/packer.nvim ~/.local/share/nvim/site/pac
 git clone https://github.com/ChristianChiarulli/lunarvim.git ~/.config/nvim
 ```
 
+Copy the default configuration
+
+```
+cp /home/$USER/.config/nvim/utils/installer/lv-config.example.lua /home/$USER/.config/nvim/lv-config.lua
+```
+
 Install plugins
 ```
 nvim -u $HOME/.config/nvim/init.lua +PackerInstall
