@@ -287,7 +287,7 @@ For example, to enable hop add the following line to your personal configuration
 O.plugin.hop.active = true
 ```
 
-The following is a list of available plugins.  Some plugins may require you to set your own keybindings.  Check the readme for each plugin to learn exactly what configuration options are available.  This list will grow as we add more plugins.  Check default-config.lua or plugins.lua to see if others have been added.  
+The following is a list of available plugins.  Some plugins may require you to set your own keybindings.  Check the github project page for each plugin to learn exactly what configuration options are available.  This list will grow as we add more plugins.  Check default-config.lua or plugins.lua to see if others have been added.  
  
 ```
 hop 
