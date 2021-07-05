@@ -13,7 +13,6 @@
   * [Leader and Whichkey](#leader-and-whichkey)
   * [Important Configuration files](#important-configuration-files)
 - [Install your own plugins](#install-your-own-plugins)
-  * [An example installation of the colorizer plugin](#an-example-installation-of-the-colorizer-plugin)
   * [Finding plugins](#finding-plugins)
 - [Using Packer](#using-packer)
   * [Packer commands](#packer-commands)
