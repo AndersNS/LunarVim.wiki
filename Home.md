@@ -13,6 +13,7 @@
   * [Leader and Whichkey](#leader-and-whichkey)
   * [Important Configuration files](#important-configuration-files)
 - [Install your own plugins](#install-your-own-plugins)
+  * [Removing plugins](#removing-plugins)
   * [Finding plugins](#finding-plugins)
 - [Using Packer](#using-packer)
   * [Packer commands](#packer-commands)
