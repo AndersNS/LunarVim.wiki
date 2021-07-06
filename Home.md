@@ -2,11 +2,7 @@
 
 - [What’s included?](https://github.com/ChristianChiarulli/LunarVim/wiki/What's-Included%3F)
 - [Project Goals](https://github.com/ChristianChiarulli/LunarVim/wiki/Project-Goals)
-- [Install In One Command!](#install-in-one-command)
-  * [Get the latest version of Neovim](#get-the-latest-version-of-neovim)
-  * [Manual Install](#manual-install)
-  * [Troubleshooting installation
-    problems](#troubleshooting-installation-problems)
+- [Installation](https://github.com/ChristianChiarulli/LunarVim/wiki/Installation)
 - [Getting started](#getting-started)
   * [Home screen](#home-screen)
   * [Leader and Whichkey](#leader-and-whichkey)
