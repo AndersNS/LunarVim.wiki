@@ -17,7 +17,6 @@
   troubleshooting](https://github.com/ChristianChiarulli/LunarVim/wiki/Useful-command-for-troubleshooting)
 - [Uninstalling LunarVim](https://github.com/ChristianChiarulli/LunarVim/wiki/Uninstalling-LunarVim)
 - [Community links](https://github.com/ChristianChiarulli/LunarVim/wiki/Community-Links)
-- [TODO](#todo)
 
 [![GitHub
 license](https://img.shields.io/github/license/ChristianChiarulli/LunarVim)](https://github.com/ChristianChiarulli/LunarVim/blob/master/LICENSE)
