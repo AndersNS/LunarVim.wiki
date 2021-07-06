@@ -1,7 +1,6 @@
 # Table of contents
 
-- [What’s included?](#whats-included)
-  * [Why do I want tree-sitter and LSP?](#why-do-i-want-tree-sitter-and-lsp)
+- [What’s included?](https://github.com/ChristianChiarulli/LunarVim/wiki/What's-Included%3F)
 - [Project Goals](#project-goals)
 - [Install In One Command!](#install-in-one-command)
   * [Get the latest version of Neovim](#get-the-latest-version-of-neovim)
