@@ -15,27 +15,9 @@
 - [Colorschemes](https://github.com/ChristianChiarulli/LunarVim/wiki/Colorschemes)
 - [Useful commands for
   troubleshooting](https://github.com/ChristianChiarulli/LunarVim/wiki/Useful-command-for-troubleshooting)
-- [Uninstalling](#uninstalling)
+- [Uninstalling LunarVim](https://github.com/ChristianChiarulli/LunarVim/wiki/Uninstalling-LunarVim)
 - [Community links](#community-links)
 - [TODO](#todo)
-
-# Community links
-
-🕸️ Website: https://www.chrisatmachine.com
-
-🐦 Twitter: https://twitter.com/chrisatmachine
-
-💻 Github: https://github.com/ChristianChiarulli
-
-📺 YouTube: https://www.youtube.com/channel/UCS97tchJDq17Qms3cux8wcA
-
-📺 Odysee: https://odysee.com/@chrisatmachine:f
-
-📺 Twitch: https://www.twitch.tv/chrisatmachine
-
-🗨️ Matrix: https://matrix.to/#/+atmachine:matrix
-
-🗨️ Discord: https://discord.gg/Xb9B4Ny
 
 # TODO
 
