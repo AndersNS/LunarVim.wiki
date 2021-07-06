@@ -15,7 +15,7 @@ O.custom_plugins = {{"folke/tokyonight.nvim"}}
 { "Pocco81/TrueZen.nvim",
     cmd = {"TZAtaraxis","TZMinimalist", "TZFocus"},
     config = function()
-      require("lv-zen").config()
+      require("lv-zen").config()  -- ~/.config/nvim/lua/lv-zen/init.lua
     end
 }
 
@@ -24,6 +24,10 @@ O.custom_plugins = {{"folke/tokyonight.nvim"}}
 ### TrueZen configuration
 
 ```
+-- ~/.config/nvim/lua/lv-zen/init.lua
+
+local M = {}
+M.config = function()
 require('true-zen').setup({
   ui = {
     bottom = {
@@ -86,5 +90,6 @@ require('true-zen').setup({
     cursor_by_mode = false,
   }
 })
-
+end
+return M
 ```
