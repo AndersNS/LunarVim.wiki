@@ -5,7 +5,7 @@
 - [Installation](https://github.com/ChristianChiarulli/LunarVim/wiki/Installation)
 - [Getting started](https://github.com/ChristianChiarulli/LunarVim/wiki/Getting-Started)
 - [Installing Plugins](https://github.com/ChristianChiarulli/LunarVim/wiki/Installing-Plugins)
-- [Installing Plugins](https://github.com/ChristianChiarulli/LunarVim/wiki/Installing-Plugins)
+- [Removing Plugins](https://github.com/ChristianChiarulli/LunarVim/wiki/Removing-Plugins)
 - [Using Packer](#using-packer)
   * [Packer commands](#packer-commands)
   * [Packer reports missing plugins](#packer-reports-missing-plugins)
