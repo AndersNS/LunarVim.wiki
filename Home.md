@@ -14,7 +14,7 @@
 - [VSCodium](https://github.com/ChristianChiarulli/LunarVim/wiki/Setting-up-VSCodium)
 - [Colorschemes](https://github.com/ChristianChiarulli/LunarVim/wiki/Colorschemes)
 - [Useful commands for
-  troubleshooting](#useful-commands-for-troubleshooting)
+  troubleshooting](https://github.com/ChristianChiarulli/LunarVim/wiki/Useful-command-for-troubleshooting)
 - [Uninstalling](#uninstalling)
 - [Community links](#community-links)
 - [TODO](#todo)
