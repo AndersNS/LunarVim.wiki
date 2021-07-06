@@ -3,6 +3,7 @@
 - [Usage](#usage)
 - [TrueZen](#truezen)
 - [Hop](#hop)
+- [Nvim-lastplace](#nvim-lastplace)
 
 ## Usage
 
