@@ -9,8 +9,7 @@
 - [Using Packer](https://github.com/ChristianChiarulli/LunarVim/wiki/Using-Packer)
 - [Clipboard Support](https://github.com/ChristianChiarulli/LunarVim/wiki/Clipboard-Support)
 - [Enabling a language server](https://github.com/ChristianChiarulli/LunarVim/wiki/Enabling-a-language-server)
-- [EFM server](#efm-server)
-- [Formatters and Linters](#formatters-and-linters)
+- [Formatters and Linters](https://github.com/ChristianChiarulli/LunarVim/wiki/Formatters-and-Linters)
 - [De-bugging](#de-bugging)
 - [VSCodium](#vscodium)
 - [Color Schemes](#color-schemes)
@@ -21,11 +20,6 @@
 - [Uninstalling](#uninstalling)
 - [Community links](#community-links)
 - [TODO](#todo)
-
-# De-bugging
-
-To set up your particular debugger, look here:
-[link](https://github.com/mfussenegger/nvim-dap/wiki/Debug-Adapter-installation)
 
 # VSCodium
 
