@@ -97,7 +97,8 @@ end
 return M
 ```
 
-## Hop
+## [Hop](https://github.com/phaazon/hop.nvim)
+Allows you to jump anywhere in a document with as few keystrokes as possible. 
 
 ### Hop Packer declaration
 
@@ -131,7 +132,8 @@ return M
 
 ```
 
-## Nvim-lastplace
+## [Nvim-lastplace](https://github.com/ethanholz/nvim-lastplace)
+Intelligently reopen files at your last edit position. 
 
 ### Nvim-lastplace declaration and configs
 
