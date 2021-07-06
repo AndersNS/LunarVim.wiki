@@ -8,7 +8,7 @@ O.custom_plugins = {{"folke/tokyonight.nvim"}}
 ```
 
 
-## TrueZen
+## [TrueZen](https://github.com/Pocco81/TrueZen.nvim)
 
 ### TrueZen Packer declaration
 
