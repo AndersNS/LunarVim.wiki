@@ -12,6 +12,8 @@ O.custom_plugins = {{"folke/tokyonight.nvim"}}
 ### TrueZen Packer declaration
 
 ```
+-- ~/.config/nvim/lv-config.lua
+
 { "Pocco81/TrueZen.nvim",
     cmd = {"TZAtaraxis","TZMinimalist", "TZFocus"},
     config = function()
