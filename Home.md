@@ -6,6 +6,7 @@
 - [Getting started](https://github.com/ChristianChiarulli/LunarVim/wiki/Getting-Started)
 - [Installing Plugins](https://github.com/ChristianChiarulli/LunarVim/wiki/Installing-Plugins)
 - [Removing Plugins](https://github.com/ChristianChiarulli/LunarVim/wiki/Removing-Plugins)
+- [Example plugin configuration](https://github.com/ChristianChiarulli/LunarVim/wiki/Example-plugin-configurations)
 - [Using Packer](https://github.com/ChristianChiarulli/LunarVim/wiki/Using-Packer)
 - [Clipboard Support](https://github.com/ChristianChiarulli/LunarVim/wiki/Clipboard-Support)
 - [Enabling a language server](https://github.com/ChristianChiarulli/LunarVim/wiki/Enabling-a-language-server)
