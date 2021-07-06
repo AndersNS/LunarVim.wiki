@@ -1,4 +1,4 @@
-# What’s included?
+# What is LunarVim?
 
 LunarVim provides neovim configuration files that take advantage of
 tree-sitter and language server protocol. The configuration is written
