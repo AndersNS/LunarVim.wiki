@@ -21,7 +21,7 @@ O.custom_plugins = {{"folke/tokyonight.nvim"}}
 
 ### TrueZen Packer declaration
 
-```
+``` lua
 -- ~/.config/nvim/lv-config.lua
 
 { "Pocco81/TrueZen.nvim",
@@ -35,7 +35,7 @@ O.custom_plugins = {{"folke/tokyonight.nvim"}}
 
 ### TrueZen configuration
 
-```
+``` lua
 -- ~/.config/nvim/lua/lv-zen/init.lua
 
 local M = {}
@@ -111,7 +111,7 @@ Allows you to jump anywhere in a document with as few keystrokes as possible.
 
 ### Hop Packer declaration
 
-```
+``` lua
 -- ~/.config/nvim/lv-config.lua
 
 {
@@ -126,7 +126,7 @@ Allows you to jump anywhere in a document with as few keystrokes as possible.
 
 ### Hop configuration
 
-```
+``` lua
 -- ~/.config/nvim/lua/lv-hop/init.lua
 
 local M = {}
@@ -146,7 +146,7 @@ Intelligently reopen files at your last edit position.
 
 ### Nvim-lastplace declaration and configs
 
-```
+``` lua
  {
        'ethanholz/nvim-lastplace',
         event = "BufRead"
