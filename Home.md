@@ -1,7 +1,7 @@
 # Table of contents
 
 - [What’s included?](https://github.com/ChristianChiarulli/LunarVim/wiki/What's-Included%3F)
-- [Project Goals](#project-goals)
+- [Project Goals](https://github.com/ChristianChiarulli/LunarVim/wiki/Project-Goals)
 - [Install In One Command!](#install-in-one-command)
   * [Get the latest version of Neovim](#get-the-latest-version-of-neovim)
   * [Manual Install](#manual-install)
