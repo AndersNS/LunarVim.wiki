@@ -9,6 +9,8 @@ Packer compiles your plugins.
 ## Available colorschemes:
 
 ``` bash
+    lunar
+    spacegray
     nvcode (basically just dark+)
     onedark
     nord
