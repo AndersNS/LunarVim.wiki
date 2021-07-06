@@ -1,5 +1,4 @@
-Color schemes are provided by [this
-repository](https://github.com/ChristianChiarulli/nvcode-color-schemes.vim).
+Color schemes are provided by [nvcode-color-schemes.vim](https://github.com/ChristianChiarulli/nvcode-color-schemes.vim).
 Follow that link for information about editing specific colors for a
 color scheme. The provided color schemes are compatible with tree-sitter
 highlight groups. Color schemes are installed to
