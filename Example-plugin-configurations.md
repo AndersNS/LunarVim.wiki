@@ -96,3 +96,37 @@ require('true-zen').setup({
 end
 return M
 ```
+
+## Hop
+
+### Hop Packer declaration
+
+```
+-- ~/.config/nvim/lv-config.lua
+
+{
+"phaazon/hop.nvim",
+    event = "BufRead",
+    config = function()
+      require("lv-hop").config()
+    end
+}
+
+```
+
+### Hop configuration
+
+```
+-- ~/.config/nvim/lua/lv-hop/init.lua
+
+local M = {}
+
+M.config = function()
+  require("hop").setup()
+  vim.api.nvim_set_keymap("n", "s", ":HopChar2<cr>", { silent = true })
+  vim.api.nvim_set_keymap("n", "S", ":HopWord<cr>", { silent = true })
+end
+
+return M
+
+```
