@@ -1,3 +1,11 @@
+# Table of contents
+
+- [Usage](#usage)
+- [TrueZen](#truezen)
+- [Hop](#hop)
+
+## Usage
+
 These example configurations are meant to be placed inside lv-config.lua using the custom_plugins table.
 
 ``` bash
