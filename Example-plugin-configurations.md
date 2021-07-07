@@ -7,13 +7,13 @@
 
 ## Usage
 
-These example configurations are meant to be placed inside lv-config.lua using the custom_plugins table.
+These example configurations are meant to be placed inside lv-config.lua using the user_plugins table.
 
 ```bash
 # lv-config.lua
-# Other, user-defined plugins will be entries in the custom_plugins table
-O.custom_plugins = {{<Git Repository>}, {<Another Git Repository>}, {<...etc>}}
-O.custom_plugins = {{"folke/tokyonight.nvim"}}
+# Other, user-defined plugins will be entries in the user_plugins table
+O.user_plugins = {{<Git Repository>}, {<Another Git Repository>}, {<...etc>}}
+O.user_plugins = {{"folke/tokyonight.nvim"}}
 ```
 
 ## [TrueZen](https://github.com/Pocco81/TrueZen.nvim)

@@ -27,11 +27,11 @@ The following is a list of available plugins.  Some plugins may require you to s
 
 ## User-defined plugins
 
-If you'd like to install plugins that aren't bundled with LunarVim, define them in your personal configuration file. Any plugins you want to use should be defined in lv-config.lua using the custom_plugins table.
+If you'd like to install plugins that aren't bundled with LunarVim, define them in your personal configuration file. Any plugins you want to use should be defined in lv-config.lua using the user_plugins table.
 
 ```
 # lv-config.lua
 # Other, user-defined plugins will be another entry in this table
-O.custom_plugins = {{"folke/tokyonight.nvim"}}
+O.user_plugins = {{"folke/tokyonight.nvim"}}
 ```
 
