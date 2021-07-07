@@ -11,7 +11,7 @@
 - [Clipboard Support](https://github.com/ChristianChiarulli/LunarVim/wiki/Clipboard-Support)
 - [Enabling a language server](https://github.com/ChristianChiarulli/LunarVim/wiki/Enabling-a-language-server)
 - [Formatters and Linters](https://github.com/ChristianChiarulli/LunarVim/wiki/Formatters-and-Linters)
-- [De-bugging](#de-bugging)
+- [Debugging](#debugging)
 - [VSCodium](https://github.com/ChristianChiarulli/LunarVim/wiki/Setting-up-VSCodium)
 - [Colorschemes](https://github.com/ChristianChiarulli/LunarVim/wiki/Colorschemes)
 - [Useful commands for
