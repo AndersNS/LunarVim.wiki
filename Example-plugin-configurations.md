@@ -23,7 +23,8 @@ O.custom_plugins = {{"folke/tokyonight.nvim"}}
 ```lua
 -- ~/.config/nvim/lv-config.lua
 
-{ "Pocco81/TrueZen.nvim",
+{ 
+    "Pocco81/TrueZen.nvim",
     cmd = {"TZAtaraxis","TZMinimalist", "TZFocus"},
     config = function()
         require("lv-zen").config()  -- ~/.config/nvim/lua/lv-zen/init.lua
@@ -114,7 +115,8 @@ Allows you to jump anywhere in a document with as few keystrokes as possible.
 ```lua
 -- ~/.config/nvim/lv-config.lua
 
-{"phaazon/hop.nvim",
+{
+    "phaazon/hop.nvim",
     event = "BufRead",
     config = function()
         require("lv-hop").config()
@@ -147,7 +149,8 @@ Intelligently reopen files at your last edit position.
 ### Nvim-lastplace declaration and configs
 
 ```lua
-{'ethanholz/nvim-lastplace',
+{
+    "ethanholz/nvim-lastplace",
     event = "BufRead"
         config = function()
         require'nvim-lastplace'.setup {
