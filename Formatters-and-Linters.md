@@ -21,6 +21,8 @@ pip3 install --user yapf
 
 ``` bash
 luarocks install --server=https://luarocks.org/dev luaformatter
+
+cargo install stylua # (this is the one we use for LunarVim)
 ```
 
 **Yaml, Json, Javascript, HTML, CSS**
