@@ -161,3 +161,18 @@ Intelligently reopen files at your last edit position.
 
 }
 ```
+
+## [Lightspeed](https://github.com/ggandor/lightspeed.nvim)
+Quick and efficient file navigation
+
+### Lightspeed declaration and configs
+
+```lua
+{
+    "ggandor/lightspeed.nvim",
+        config = function()
+            local ops = { mode = "o" },
+            wk.register({ ["z"] = "Light speed", ["Z"] = "Light speed bwd" }, ops)
+        end
+}
+```
