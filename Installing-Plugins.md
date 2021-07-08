@@ -35,3 +35,6 @@ If you'd like to install plugins that aren't bundled with LunarVim, define them 
 O.user_plugins = {{"folke/tokyonight.nvim"}}
 ```
 
+## Example plugins
+
+We've provided some example configuration of plugins [here](https://github.com/ChristianChiarulli/LunarVim/wiki/Example-plugin-configurations)
