@@ -13,7 +13,7 @@ In order for Java LSP to work, edit `~/.local/share/nvim/lspinstall/java/jdtls.s
 Most common languages should be supported out of the box, if yours is
 not I would welcome a PR
 
-## Lsp errors
+## LSP errors
 
 LunarVim lists the attached lsp server in the bottom status bar. If it
 says ‘No client connected’ use :LspInfo to troubleshoot.
