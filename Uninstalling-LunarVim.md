@@ -5,7 +5,7 @@ Changed your mind about LunarVim? To remove it entirely:
 rm -R ~/.config/nvim
 
 # Delete the plugins
-rm -Rf ~/.local/share/nvim
+rm -Rf ~/.local/share/nvim/pack/packer
 
 # Delete the logs
 rm -R ~/.cache/nvim
