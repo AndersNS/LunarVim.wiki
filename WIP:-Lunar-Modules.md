@@ -367,6 +367,7 @@ colorizer.setup({ "*" }, {
   "sindrets/diffview.nvim",
   event = "BufRead",
 },
+```
 
 ## Use project for telescope
 ```
