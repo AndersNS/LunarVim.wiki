@@ -1,0 +1,338 @@
+
+## Octo
+```
+  {
+    "pwntester/octo.nvim",
+    event = "BufRead",
+  }
+```
+## Gitlinker
+```
+  {
+    "ruifm/gitlinker.nvim",
+    event = "BufRead",
+    config = function()
+      require("gitlinker").setup {
+        opts = {
+          -- remote = 'github', -- force the use of a specific remote
+          -- adds current line nr in the url for normal mode
+          add_current_line_on_normal_mode = true,
+          -- callback for what to do with the url
+          action_callback = require("gitlinker.actions").open_in_browser,
+          -- print the url after performing the action
+          print_url = false,
+          -- mapping to call url generation
+          mappings = "<leader>gy",
+        },
+      }
+    end,
+    requires = "nvim-lua/plenary.nvim",
+  }
+```
+
+## Hop
+```
+  {
+    "phaazon/hop.nvim",
+    event = "BufRead",
+    config = function()
+      require("hop").setup()
+      vim.api.nvim_set_keymap("n", "s", ":HopChar2<cr>", { silent = true })
+      vim.api.nvim_set_keymap("n", "S", ":HopWord<cr>", { silent = true })
+    end,
+  }
+```
+
+## Better Todo Comments
+```
+{
+  "folke/todo-comments.nvim",
+  event = "BufRead",
+}
+```
+
+## Easily Create Gists
+```
+  {
+    "mattn/vim-gist",
+    event = "BufRead",
+    
+    requires = "mattn/webapi-vim",
+  }
+```
+## Git Blame
+```
+  {
+    "f-person/git-blame.nvim",
+    event = "BufRead",
+  }
+vim.cmd "highlight default link gitblame SpecialComment"
+vim.g.gitblame_enabled = 0
+```
+## LSP Colors
+```
+  {
+    "folke/lsp-colors.nvim",
+    event = "BufRead",
+  }
+```
+
+## Ranger
+```
+  {
+    "kevinhwang91/rnvimr",
+    cmd = "Rnvimr",
+    config = function()
+      require("lv-rnvimr").config()
+    end,
+  }
+-- Make Ranger replace netrw and be the file explorer
+-- vim.g.rnvimr_ex_enable = 1
+vim.g.rnvimr_draw_border = 1
+vim.g.rnvimr_pick_enable = 1
+vim.g.rnvimr_bw_enable = 1
+vim.api.nvim_set_keymap("n", "-", ":RnvimrToggle<CR>", { noremap = true, silent = true })
+```
+## Dial :Enhanced increment/decrement
+```
+  {
+    "monaqa/dial.nvim",
+    event = "BufRead",
+    config = function()
+      require("lv-dial").config()
+    end,
+  }
+local M = {}
+
+M.config = function()
+  vim.cmd [[
+nmap <C-a> <Plug>(dial-increment)
+nmap <C-x> <Plug>(dial-decrement)
+vmap <C-a> <Plug>(dial-increment)
+vmap <C-x> <Plug>(dial-decrement)
+vmap g<C-a> <Plug>(dial-increment-additional)
+vmap g<C-x> <Plug>(dial-decrement-additional)
+]]
+
+  local dial = require "dial"
+
+  dial.augends["custom#boolean"] = dial.common.enum_cyclic {
+    name = "boolean",
+    strlist = { "true", "false" },
+  }
+  table.insert(dial.config.searchlist.normal, "custom#boolean")
+
+  -- For Languages which prefer True/False, e.g. python.
+  dial.augends["custom#Boolean"] = dial.common.enum_cyclic {
+    name = "Boolean",
+    strlist = { "True", "False" },
+  }
+  table.insert(dial.config.searchlist.normal, "custom#Boolean")
+
+end
+
+return M
+```
+
+## matchup
+```
+  {
+    "andymass/vim-matchup",
+    event = "CursorMoved",
+    config = function()
+      require("lv-matchup").config()
+    end,
+  }
+
+local M = {}
+
+M.config = function()
+  vim.g.matchup_matchparen_offscreen = { method = "popup" }
+end
+
+return M
+```
+
+## numb
+```
+  {
+    "nacro90/numb.nvim",
+    event = "BufRead",
+    config = function()
+      require("numb").setup {
+        show_numbers = true, -- Enable 'number' for the window while peeking
+        show_cursorline = true, -- Enable 'cursorline' for the window while peeking
+      }
+    end,
+  }
+```
+## Better quickfix
+```
+  {
+    "kevinhwang91/nvim-bqf",
+    event = "BufRead",
+  }
+```
+
+## Search & Replace
+```
+  {
+    "windwp/nvim-spectre",
+    event = "BufRead",
+    config = function()
+      require("spectre").setup()
+    end,
+  }
+```
+
+## lsp root with this nvim-tree will follow you
+```
+  {
+    "ahmedkhalf/lsp-rooter.nvim",
+    event = "BufRead",
+    config = function()
+      require("lsp-rooter").setup()
+    end,
+  }
+```
+
+## Markdown preview
+```
+  {
+    "iamcco/markdown-preview.nvim",
+    run = "cd app && npm install",
+    ft = "markdown",
+  }
+```
+
+## HTML preview
+```
+  {
+    "turbio/bracey.vim",
+    event = "BufRead",
+    run = "npm install --prefix server",
+  }
+```
+## Code: Interactive scratchpad
+```
+{
+    "metakirby5/codi.vim",
+    cmd = "Codi",
+  }
+```
+## Snap
+```
+  {
+  "camspiers/snap",
+  rocks = "fzy",
+  config = function()
+     require("lv-snap").config()
+  end,
+  }
+
+local M = {}
+
+M.config = function()
+  local snap = require "snap"
+  local layout = snap.get("layout").bottom
+  local file = snap.config.file:with { consumer = "fzy", layout = layout }
+  local vimgrep = snap.config.vimgrep:with { layout = layout }
+  snap.register.command("find_files", file { producer = "ripgrep.file" })
+  snap.register.command("buffers", file { producer = "vim.buffer" })
+  snap.register.command("oldfiles", file { producer = "vim.oldfile" })
+  snap.register.command("live_grep", vimgrep {})
+end
+
+return M
+```
+
+## Tabnine
+```
+  {
+    "tzachar/compe-tabnine",
+    run = "./install.sh",
+  }
+```
+
+## Colorizer
+```
+  {
+    "norcalli/nvim-colorizer.lua",
+    event = "BufWinEnter",
+    config = function()
+      require "lv-colorizer"
+      -- vim.cmd "ColorizerReloadAllBuffers"
+    end,
+  }
+
+local status_ok, colorizer = pcall(require, "colorizer")
+if not status_ok then
+  return
+end
+colorizer.setup({ "*" }, {
+  RGB = true, -- #RGB hex codes
+  RRGGBB = true, -- #RRGGBB hex codes
+  RRGGBBAA = true, -- #RRGGBBAA hex codes
+  rgb_fn = true, -- CSS rgb() and rgba() functions
+  hsl_fn = true, -- CSS hsl() and hsla() functions
+  css = true, -- Enable all CSS features: rgb_fn, hsl_fn, names, RGB, RRGGBB
+  css_fn = true, -- Enable all CSS *functions*: rgb_fn, hsl_fn
+})
+-- names    = true;         -- "Name" codes like Blue
+```
+
+
+## Symbol Outline
+```
+  {
+    "simrat39/symbols-outline.nvim",
+    cmd = "SymbolsOutline",
+  }
+```
+
+## Trouble
+```
+   {
+    "folke/trouble.nvim",
+    cmd = "TroubleToggle",
+  }
+
+ if O.plugin.trouble.active then
+   mappings["D"] = {
+     name = "Diagnostics",
+     t = { "<cmd>TroubleToggle<cr>", "trouble" },
+     w = { "<cmd>TroubleToggle lsp_workspace_diagnostics<cr>", "workspace" },
+     d = { "<cmd>TroubleToggle lsp_document_diagnostics<cr>", "document" },
+     q = { "<cmd>TroubleToggle quickfix<cr>", "quickfix" },
+     l = { "<cmd>TroubleToggle loclist<cr>", "loclist" },
+     r = { "<cmd>TroubleToggle lsp_references<cr>", "references" },
+   }
+ end
+```
+## Sane gx for netrw_gx bug
+```
+  {
+    "felipec/vim-sanegx",
+    event = "BufRead",
+  }
+```
+## Colorschemes
+```
+  { "christianchiarulli/nvcode-color-schemes.vim", opt = true }
+```
+
+## Treesitter playground
+```
+   {
+    "nvim-treesitter/playground",
+     event = "BufRead",
+    }
+```
+
+## Rainbow parentheses
+```
+   {
+    "p00f/nvim-ts-rainbow",
+    
+  }
+```
