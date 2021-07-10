@@ -25,10 +25,16 @@ plugin = {
 
 If you'd like to install plugins that aren't bundled with LunarVim, define them in your personal configuration file. Any plugins you want to use should be defined in `lv-config.lua` using the user_plugins table.
 
-```
-# lv-config.lua
-# Other, user-defined plugins will be another entry in this table
-O.user_plugins = {{"folke/tokyonight.nvim"}}
+```lua
+-- lv-config.lua
+-- Other, user-defined plugins will be another entry in this table
+O.user_plugins = {
+    {"folke/tokyonight.nvim"}, {
+        "ray-x/lsp_signature.nvim",
+        config = function() require"lsp_signature".on_attach() end,
+        event = "InsertEnter"
+    }
+}
 ```
 
 ## Example plugins
