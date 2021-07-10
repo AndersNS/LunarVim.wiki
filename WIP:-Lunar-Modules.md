@@ -343,3 +343,12 @@ colorizer.setup({ "*" }, {
   event = "InsertEnter",
 },
 ```
+
+## Use fzy for telescope
+```
+{
+  "nvim-telescope/telescope-fzy-native.nvim",
+  event = "BufRead",
+  disable = not O.plugin.telescope_fzy.active,
+}
+```
