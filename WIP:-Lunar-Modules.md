@@ -352,3 +352,36 @@ colorizer.setup({ "*" }, {
   disable = not O.plugin.telescope_fzy.active,
 }
 ```
+
+## comments in context
+```
+{
+  "JoosepAlviste/nvim-ts-context-commentstring",
+  event = "BufRead",
+},
+```
+
+## Diffview
+```
+{
+  "sindrets/diffview.nvim",
+  event = "BufRead",
+},
+
+## Use project for telescope
+```
+{
+  "nvim-telescope/telescope-project.nvim",
+  event = "BufWinEnter",
+  setup = function()
+    vim.cmd [[packadd telescope.nvim]]
+  end,
+},
+```
+
+## Lush Create Color Schemes
+```
+{
+  "rktjmp/lush.nvim",
+}
+```
