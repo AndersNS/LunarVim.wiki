@@ -331,8 +331,15 @@ colorizer.setup({ "*" }, {
 
 ## Rainbow parentheses
 ```
-   {
-    "p00f/nvim-ts-rainbow",
-    
-  }
+{
+  "p00f/nvim-ts-rainbow",
+}
+```
+
+## Autotags <div>|</div>
+```
+{
+  "windwp/nvim-ts-autotag",
+  event = "InsertEnter",
+},
 ```
